@@ -1,16 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async headers() {
-    // Allow the embeddable widget to be loaded cross-origin from client sites.
+    // The widget is loaded from customers' websites.
     return [
-      {
-        source: "/embed.js",
-        headers: [{ key: "Access-Control-Allow-Origin", value: "*" }],
-      },
-      {
-        source: "/api/chat",
-        headers: [{ key: "Access-Control-Allow-Origin", value: "*" }],
-      },
+      { source: "/embed.js", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }, { key: "Cache-Control", value: "public, max-age=300" }] },
     ];
   },
 };

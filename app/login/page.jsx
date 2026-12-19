@@ -24,7 +24,7 @@ export default function Login() {
   return (
     <div className="wrap">
       <div className="center card">
-        <div className="brand" style={{ marginBottom: 18 }}><i /> KeptDesk<b>AI</b></div>
+        <div className="brand" style={{ marginBottom: 18 }}><i /> Kept<b>Desk</b></div>
         <h2 style={{ fontSize: 24 }}>Welcome back</h2>
         <label className="field"><span>Email</span>
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} /></label>
